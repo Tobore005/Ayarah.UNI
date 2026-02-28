@@ -11,16 +11,26 @@ const App = () => {
   return (
     <div>
       <Navbar />
-      <Hero />
+      <section id="home">
+        <Hero />
+      </section>
       <div className="container">
-        <Title subTitle='Our PROGRAM' title='What we Offer' />
-        <Programs />
-        <About />
-        <Title subTitle='Gallery' title='Campus Photos' />
-         <Campus/>
-         <Title subTitle='TESTIMONIALS' title='What Our Students Say' />
-        <Testimonials/>
-      </div> 
+        <section id="programs">
+          <Title subTitle='Our PROGRAM' title='What we Offer' />
+          <Programs />
+        </section>
+        <section id="about">
+          <About />
+        </section>
+        <section id="campus">
+          <Title subTitle='Gallery' title='Campus Photos' />
+          <Campus/>
+        </section>
+        <section id="testimonials">
+          <Title subTitle='TESTIMONIALS' title='What Our Students Say' />
+          <Testimonials/>
+        </section>
+      </div>
     </div>
   );
 };

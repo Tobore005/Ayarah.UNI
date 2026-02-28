@@ -12,6 +12,15 @@ nav{
     z-index: 10;
 }
 
+@media (max-width: 768px) {
+    nav{
+        padding: 4px 8px;
+    }
+    .logo{
+        width: 140px;
+    }
+}
+
 .logo{
      width: 180px;
 }
@@ -26,4 +35,42 @@ nav ul li{
 .dark-nav{
     background: #212ea0;
     transition: 0.5s;
+}
+
+/* mobile menu toggle button */
+.menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle{
+        display: block;
+    }
+    nav ul{
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background: rgba(33,46,160,0.9);
+        flex-direction: column;
+        width: 220px;
+        display: none;
+        padding: 12px 0;
+    }
+    nav.nav-open ul{
+        display: flex;
+    }
+    nav ul li{
+        display: block;
+        margin: 10px 16px;
+    }
+    .btn{
+        width: 100%;
+        justify-content: center;
+    }
 }

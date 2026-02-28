@@ -1,16 +1,63 @@
+/* Simple responsive square gallery */
 .campus{
-    margin: 80px auto;
-    width: 90%;
+    margin: 60px auto;
+    width: 92%;
+    max-width: 1100px;
     text-align: center;
+    box-sizing: border-box;
+    padding: 8px 0;
 }
 
 .gallery{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    align-items: stretch;
+    justify-items: center;
+    margin-bottom: 24px;
 }
+
+/* Make each image a responsive square */
 .gallery img{
-    width: 23%;
+    width: 100%;
+    aspect-ratio: 1 / 1;        /* keeps image square */
+    object-fit: cover;
     border-radius: 10px;
+    display: block;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* subtle hover for pointer devices */
+@media (hover: hover){
+  .gallery img:hover{
+      transform: scale(1.03);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+  }
+}
+
+/* larger screens: 4 columns */
+@media (min-width: 900px){
+    .gallery{
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+}
+
+/* tablet: 2 columns */
+@media (max-width: 900px) and (min-width: 601px){
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* mobile: single column stacked (still square but centered) */
+@media (max-width: 600px){
+    .campus{
+        margin: 36px auto;
+        width: 96%;
+    }
+    .gallery{
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
 }

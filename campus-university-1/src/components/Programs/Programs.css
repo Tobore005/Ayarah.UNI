@@ -1,0 +1,55 @@
+.hero-programs {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+.programs-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.programs-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.program-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+}
+
+.program-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.program-card h3 {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  color: #007bff;
+}
+
+.program-card p {
+  font-size: 1rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .programs-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}

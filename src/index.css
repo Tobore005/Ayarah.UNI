@@ -18,9 +18,36 @@ a{
     cursor: pointer;
 }
 
+/* make all images fluid by default */
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 .container{
     padding-left: 10%;
     padding-right: 10%;
+}
+
+/* adjust container and text on small screens */
+@media (max-width: 1024px) {
+    .container{
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+}
+@media (max-width: 768px) {
+    .container{
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+@media (max-width: 480px) {
+    .container{
+        padding-left: 4%;
+        padding-right: 4%;
+    }
 }
 
 .btn{
